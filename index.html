@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Somango</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 130'%3E%3Cpath d='M48 8C78 4 98 34 94 70C91 104 66 126 42 122C16 118 2 92 8 62C12 36 24 12 48 8Z' fill='%23ffb81c'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Baloo+Tammudu+2:wght@600;700&family=Mukta:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Brand: green from the logo, mango yellow, one ripe-red accent. Fixed light palette in every theme. */
+:root{color-scheme:light;--green:#0e7f22;--deep:#07451a;--mango:#ffc02e;--pale:#fff3cf;--red:#d8401f;--ink:#12301a;--white:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--ink);font:17px/1.55 Mukta,"Noto Sans Telugu",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2","Baloo Tammudu 2",Mukta,"Noto Sans Telugu",sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,56px);font-weight:700}h2{font-size:clamp(31px,3.8vw,44px);font-weight:700}h3{font-size:23px;font-weight:700}
+p{margin:0;max-width:62ch}img,svg{max-width:100%;display:block}a{color:inherit}
+.band{padding-block:clamp(52px,7vw,92px);padding-inline:max(5vw,18px)}.in{max-width:1200px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:8px 24px;border:0;border-radius:12px;background:var(--green);color:#fff;font:700 17px Mukta,"Noto Sans Telugu",sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--deep)}.btn.alt{background:#fff;color:var(--deep)}.btn.alt:hover{background:var(--pale)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+:lang(te) h1,:lang(te) h2,:lang(te) h3,:lang(hi) h1,:lang(hi) h2,:lang(hi) h3{line-height:1.3}:lang(te) body{font-size:16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:9;background:#fff;padding:10px max(5vw,18px)}
+header .in{display:flex;align-items:center;gap:28px}header img{width:142px;height:auto}
+nav{display:flex;gap:22px;margin-left:auto}nav a{text-decoration:none;font-weight:600;padding:10px 0}nav a:hover{color:var(--green);text-decoration:underline;text-underline-offset:6px}
+header .btn{min-height:44px;padding:6px 18px}
+.lang{display:flex;border:2px solid var(--green);border-radius:12px;overflow:hidden;flex:none}.lang button{min-height:40px;padding:4px 10px;border:0;background:#fff;color:var(--deep);font:700 15px Mukta,"Noto Sans Telugu",sans-serif;cursor:pointer}.lang button[aria-pressed=true]{background:var(--green);color:#fff}
+@media(max-width:560px){header .in{gap:10px}header img{width:104px}.lang button{padding:4px 7px;font-size:14px}header .btn{padding:6px 10px;font-size:15px}}
+@media(max-width:1100px){nav{display:none}.lang{margin-left:auto}}
+</style>
+<header><div class="in">
+  <a href="#top" aria-label="Somango home"><img src="logo.png" alt="Somango" width="560" height="157"></a>
+  <nav aria-label="Main"><a href="#products">Products</a><a href="#pests">Pests</a><a href="#crops">Find by crop</a><a href="#palm">Palm crops</a><a href="#use">How to use</a><a href="#dealers">Dealers</a></nav>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" lang="en">EN</button><button type="button" data-l="te" lang="te">తెలుగు</button><button type="button" data-l="hi" lang="hi">हिंदी</button></div>
+  <a class="btn" href="#enquire">Enquire</a>
+</div></header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+        <linearGradient id="mg" x1="0" y1="0" x2=".7" y2="1"><stop offset="0" stop-color="#ffd84a"/><stop offset=".55" stop-color="#ffa21a"/><stop offset="1" stop-color="#e8641c"/></linearGradient>
+        <linearGradient id="jar" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset=".5" stop-color="#eaf7e4" stop-opacity=".5"/><stop offset="1" stop-color="#b9dcb6" stop-opacity=".8"/></linearGradient>
+        <clipPath id="mc"><path d="M48 8C78 4 98 34 94 70C91 104 66 126 42 122C16 118 2 92 8 62C12 36 24 12 48 8Z"/></clipPath>
+        <symbol id="mango" viewBox="0 0 100 130"><path d="M48 8C78 4 98 34 94 70C91 104 66 126 42 122C16 118 2 92 8 62C12 36 24 12 48 8Z" fill="url(#mg)"/><g clip-path="url(#mc)"><path d="M100 20C84 90 56 112 6 108L30 140L110 130Z" fill="#c9431a" opacity=".38"/><path d="M26 40C32 26 42 20 52 20" stroke="#fff3b0" stroke-width="7" stroke-linecap="round" fill="none"/></g><path d="M46 12C48 6 48 3 47 0" stroke="#5a3a17" stroke-width="5" fill="none"/></symbol>
+        <symbol id="leaf" viewBox="0 0 200 60"><path d="M0 30C40 0 130 -4 200 30C130 64 40 60 0 30Z" fill="#17892b"/><path d="M0 30C40 60 130 64 200 30Z" fill="#0a5e1d"/><path d="M4 30H190" stroke="#8fca5b" stroke-width="3"/></symbol>
+        <symbol id="fly" viewBox="0 0 40 30"><path d="M18 14L2 4C0 12 8 18 18 16ZM22 14L38 4C40 12 32 18 22 16Z" fill="#fff" stroke="#5d4a26" stroke-width="1.5"/><ellipse cx="20" cy="19" rx="5" ry="9" fill="#b9721b"/><path d="M15 19H25M16 24H24" stroke="#3a240c" stroke-width="2"/><circle cx="20" cy="8" r="4" fill="#7b1d12"/></symbol>
+        <symbol id="rhino" viewBox="0 0 80 100"><path d="M22 42L6 32M20 58L3 60M24 76L10 90M58 42L74 32M60 58L77 60M56 76L70 90" stroke="#2a120a" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M40 30C62 30 66 50 64 68C62 88 52 96 40 96S18 88 16 68C14 50 18 30 40 30Z" fill="#5a2413"/><path d="M40 30C62 30 66 50 64 68C62 88 52 96 40 96Z" fill="#3a150b"/><path d="M40 44V95" stroke="#1f0a05" stroke-width="2.5"/><path d="M20 44C20 28 28 22 40 22S60 28 60 44C50 49 30 49 20 44Z" fill="#451a0e"/><path d="M30 24C30 14 34 13 37 12C38 6 42 2 47 1C44 6 44 10 45 13C49 15 50 18 50 24Z" fill="#2a120a"/><path d="M25 56C24 66 26 76 30 82" stroke="#a85a3a" stroke-width="4" stroke-linecap="round" fill="none"/></symbol>
+        <symbol id="weevil" viewBox="0 0 80 100"><path d="M26 44L10 34M24 60L7 62M28 76L15 90M54 44L70 34M56 60L73 62M52 76L65 90" stroke="#4a1408" stroke-width="4.5" stroke-linecap="round" fill="none"/><path d="M40 20C40 12 39 6 37 1" stroke="#7a2410" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M38 12L26 6M40 12L52 6" stroke="#4a1408" stroke-width="2.5" stroke-linecap="round"/><path d="M40 16C54 18 57 32 55 44H25C23 32 26 18 40 16Z" fill="#c8451c"/><path d="M25 43H55C61 60 56 84 48 90H32C24 84 19 60 25 43Z" fill="#b5381a"/><path d="M40 43H55C61 60 56 84 48 90H40Z" fill="#8a2610"/><path d="M34 88H46L40 98Z" fill="#8a2610"/><path d="M40 44V89M32 48V84M48 48V84" stroke="#5f1808" stroke-width="2"/><g fill="#1d0905"><circle cx="34" cy="28" r="2.6"/><circle cx="46" cy="28" r="2.6"/><circle cx="40" cy="35" r="2.6"/><circle cx="33" cy="38" r="2"/><circle cx="47" cy="38" r="2"/></g></symbol>
+        <symbol id="moth" viewBox="0 0 80 100"><path d="M38 24C28 14 18 10 8 12M42 24C52 14 62 10 72 12" stroke="#4b4236" stroke-width="2.5" fill="none"/><path d="M40 28C26 34 18 62 22 92L40 84Z" fill="#a89a82"/><path d="M40 28C54 34 62 62 58 92L40 84Z" fill="#857860"/><path d="M40 30V84" stroke="#4b4236" stroke-width="3"/><circle cx="40" cy="26" r="7" fill="#6b5f4b"/><g fill="#3a3226"><circle cx="30" cy="54" r="3"/><circle cx="28" cy="70" r="2.6"/><circle cx="50" cy="54" r="3"/><circle cx="52" cy="70" r="2.6"/><circle cx="33" cy="80" r="2"/><circle cx="47" cy="80" r="2"/></g></symbol>
+        <symbol id="brinjal" viewBox="0 0 80 100"><path d="M40 20C60 22 72 48 68 72C64 92 50 98 38 97C20 96 10 82 12 66C14 44 24 22 40 20Z" fill="#6a2c86"/><path d="M50 23C64 34 71 54 68 72C64 92 50 98 38 97C56 84 62 52 50 23Z" fill="#451a5c"/><path d="M24 46C20 56 19 64 21 72" stroke="#b98ad0" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M40 2V14M40 12C28 12 22 20 20 32L31 26L40 36L49 26L61 32C58 20 52 12 40 12Z" fill="#17892b" stroke="#17892b" stroke-width="4"/><circle cx="42" cy="66" r="8" fill="#1f0a2b"/><path d="M42 66q8-10 14-2t12-2" stroke="#ffd9c9" stroke-width="7" stroke-linecap="round" fill="none"/></symbol>
+        <symbol id="orange" viewBox="0 0 80 100"><circle cx="38" cy="62" r="34" fill="#f58a14"/><path d="M58 34A34 34 0 1 1 14 86A40 40 0 0 0 58 34Z" fill="#cf5c0c"/><path d="M16 52C18 44 24 38 32 36" stroke="#ffd08a" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M38 30V20C46 8 60 8 70 14C62 26 50 28 38 26Z" fill="#17892b"/><use href="#fly" x="26" y="44" width="50" height="38"/></symbol>
+        <symbol id="bucket" viewBox="0 0 160 210"><path d="M80 0V44M34 74C34 34 126 34 126 74" stroke="#40361f" stroke-width="4" fill="none"/><path d="M80 52V70" stroke="#40361f" stroke-width="3"/><path d="M22 74H138L124 200H36Z" fill="#e9b51c"/><path d="M96 74H138L124 200H92Z" fill="#c08c0a"/><path d="M16 62H144V80H16Z" fill="#ffd44d"/><rect x="46" y="94" width="24" height="16" rx="8" fill="#3a2a08"/><rect x="90" y="94" width="24" height="16" rx="8" fill="#3a2a08"/><path d="M42 150L45 184" stroke="#fff0b0" stroke-width="6" stroke-linecap="round"/></symbol>
+        <symbol id="trap" viewBox="0 0 160 250">
+          <path d="M80 0V34" stroke="#40361f" stroke-width="4"/><circle cx="80" cy="36" r="7" fill="none" stroke="#40361f" stroke-width="4"/>
+          <path d="M20 84C22 54 48 42 80 42S138 54 140 84Z" fill="#0e7f22"/><path d="M96 43C126 46 139 60 140 84H112C112 66 108 52 96 43Z" fill="#07551a"/><rect x="14" y="82" width="132" height="14" rx="6" fill="#07451a"/>
+          <path d="M24 96H136V212C136 232 112 240 80 240S24 232 24 212Z" fill="url(#jar)" stroke="#5f9468" stroke-width="3"/>
+          <path d="M80 96V122" stroke="#40361f" stroke-width="3"/><rect x="66" y="120" width="28" height="34" rx="5" fill="#d8401f"/><path d="M84 120H89Q94 120 94 125V149Q94 154 89 154H84Z" fill="#a52c12"/>
+          <ellipse cx="24" cy="136" rx="7" ry="13" fill="#07451a"/><ellipse cx="136" cy="136" rx="7" ry="13" fill="#07451a"/>
+          <path d="M26 204C60 212 100 212 134 204V212C134 230 112 238 80 238S26 230 26 212Z" fill="#cfa04b" opacity=".55"/>
+          <use href="#fly" x="40" y="198" width="30" height="24"/><use href="#fly" x="74" y="206" width="30" height="24"/><use href="#fly" x="100" y="192" width="28" height="22"/>
+          <path d="M36 106V190" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".85"/>
+        </symbol>
+      </defs></svg>
+<style>
+#top{background:var(--mango);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:600px}
+.say{padding:clamp(40px,6vw,90px) clamp(20px,4vw,60px) clamp(40px,6vw,90px) max(5vw,18px,calc((100vw - 1200px)/2));display:grid;gap:22px;align-content:center;justify-items:start}
+.say p{font-size:20px;max-width:34ch;color:#2c2a08}.go{display:flex;flex-wrap:wrap;gap:12px}
+#top>img{width:100%;height:100%;object-fit:cover;max-height:720px}
+@media(max-width:760px){#top{grid-template-columns:minmax(0,1fr);min-height:0}#top>img{height:320px}}
+</style>
+<section id="top">
+  <div class="say">
+    <h1>Stop fruit flies before they reach your mangoes</h1>
+    <p>Traps and lures for mango, palm, vegetable and citrus crops. Made simple for every farmer, from ten trees to a full orchard.</p>
+    <div class="go"><a class="btn" href="#products">See products</a><a class="btn alt" href="#crops">Find by crop</a></div>
+  </div>
+  <img src="img/mango-hero.jpg" width="2000" height="1333" alt="Two ripening mangoes hanging from a branch">
+</section>
+
+<style>
+#harm{background:var(--deep);color:#fff}#harm .in{display:grid;gap:34px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;list-style:none;margin:0;padding:0}
+.steps h3{color:var(--mango);margin:14px 0 6px}.steps svg{height:120px;width:auto}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.steps{gap:22px 16px}.steps svg{height:92px}.steps p{font-size:16px}}
+</style>
+<section id="harm" class="band"><div class="in">
+  <h2>One fly under the skin can spoil the whole mango</h2>
+  <ol class="steps">
+    <li><svg viewBox="0 0 120 130" aria-hidden="true"><use href="#mango" width="100" height="130"/><use href="#fly" x="52" y="26" width="52" height="39"/></svg><h3>Eggs</h3><p>The female fly pierces the skin and lays eggs inside the fruit.</p></li>
+    <li><svg viewBox="0 0 120 130" aria-hidden="true"><use href="#mango" width="100" height="130"/><ellipse cx="50" cy="74" rx="30" ry="34" fill="#ffe27a"/><path d="M34 66q8-9 16 0t16 0M38 88q8-9 16 0t12-2" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none"/></svg><h3>Maggots</h3><p>They hatch and feed on the pulp, where a spray cannot easily reach.</p></li>
+    <li><svg viewBox="0 0 120 130" aria-hidden="true"><path d="M0 92H120V130H0Z" fill="#7a4d22"/><use href="#mango" x="16" y="22" width="66" height="86"/><path d="M0 98C40 88 80 104 120 94V130H0Z" fill="#5a3515"/><ellipse cx="94" cy="114" rx="9" ry="5" fill="#d9a35a"/><circle cx="44" cy="70" r="9" fill="#6b2f0c"/></svg><h3>Fruit drop</h3><p>The fruit rots and falls. The maggots move into the soil to pupate.</p></li>
+    <li><svg viewBox="0 0 120 130" aria-hidden="true"><use href="#fly" x="6" y="8" width="62" height="46"/><use href="#fly" x="54" y="46" width="62" height="46"/><use href="#fly" x="8" y="82" width="54" height="40"/></svg><h3>More flies</h3><p>New adults come out and start again. Trapping early breaks this cycle.</p></li>
+  </ol>
+</div></section>
+
+<style>
+#pests{background:var(--pale)}#pests .in{display:grid;gap:30px}
+.bugs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 22px}
+.bugs a{text-decoration:none;display:grid;grid-template-columns:132px minmax(0,1fr);gap:18px;align-items:center}
+.bugs img{width:132px;height:132px;object-fit:cover;border-radius:50%}.bugs h3{margin-bottom:4px}.bugs p{font-size:16px}.bugs b{color:var(--green);text-decoration:underline;text-underline-offset:4px}
+.bugs a:hover b{color:var(--deep)}
+@media(max-width:1000px){.bugs{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.bugs{grid-template-columns:minmax(0,1fr)}.bugs a{grid-template-columns:104px minmax(0,1fr)}.bugs img{width:104px;height:104px}}
+</style>
+<section id="pests" class="band"><div class="in">
+  <div class="top"><h2>Which pest is in your field?</h2><p>Match the photo and the damage, then ask for the right lure.</p></div>
+  <div class="bugs" id="bugs"></div>
+</div></section>
+
+<style>
+#products .in{display:grid;gap:30px}.top{display:grid;gap:10px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:44px 22px}
+.item{display:flex;flex-direction:column;gap:8px}.pic{background:var(--pale);border-radius:18px;height:280px;display:grid;place-items:center;margin-bottom:8px;overflow:hidden}.pic svg{height:206px;width:auto}.pic img{width:100%;height:100%;object-fit:cover}.pic img[src*=rhino]{mix-blend-mode:multiply}.pic:has(img[src*=rhino]){background:#d9efc4!important}
+.item:nth-child(4n+2) .pic{background:#ffd8c4}.item:nth-child(4n+3) .pic{background:#d9efc4}.item:nth-child(4n) .pic{background:var(--mango)}
+.item p{flex:1}.item small{font-size:15px;color:#3d5a43}.item .btn{margin-top:8px}@media(max-width:520px){.pic{height:290px}}.note{font-size:15px;color:#3d5a43}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="products" class="band"><div class="in">
+  <div class="top"><h2>Products</h2><p>Ask for today’s price, pack size and delivery to your village or shop.</p></div>
+  <div class="grid" id="list"></div>
+  <p class="note">Lure photos show the pest or crop, not the pack.</p>
+</div></section>
+
+<style>
+#crops{background:var(--mango)}#crops .in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,5vw,70px);align-items:center}
+.pick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}.pick button{padding:0;border:3px solid transparent;border-radius:14px;overflow:hidden;background:#fff;color:var(--deep);font:700 16px/1.2 Mukta,"Noto Sans Telugu",sans-serif;cursor:pointer}
+.pick img{width:100%;height:auto;aspect-ratio:1.15;object-fit:cover}.pick span{display:block;padding:9px 4px}
+.pick button:hover{border-color:var(--deep)}.pick button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+.ans{background:#fff;border-radius:22px;padding:clamp(22px,3vw,36px);display:grid;gap:14px;min-height:330px;align-content:center;justify-items:start}.ans>img{width:100%;height:230px;object-fit:cover;border-radius:14px}.ans h3{font-size:30px}.ans dl{margin:0;display:grid;gap:10px}.ans dt{font-size:15px;color:#3d5a43}.ans dd{margin:0;font-weight:700;font-size:19px}
+@media(max-width:860px){#crops .in{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.pick{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.pick button{font-size:15px}}
+</style>
+<section id="crops" class="band"><div class="in">
+  <div><h2>What are you growing?</h2><p style="margin-top:12px">Different pests come to different lures and colours. Choose your crop to see what suits it.</p><div class="pick" id="pick" role="group" aria-label="Crop"></div></div>
+  <div class="ans" id="ans" aria-live="polite"></div>
+</div></section>
+
+<style>
+#palm{background:var(--deep);color:#fff}#palm .in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,5vw,72px);align-items:center}
+.pests{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px;margin:28px 0}.pests img{width:100%;height:210px;object-fit:cover;margin-bottom:14px;border-radius:16px}.pests h3{color:var(--mango);margin-bottom:6px}.pests p+p{margin-top:8px}
+.bkt{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;align-items:center}.bkt img{width:150px;height:150px;object-fit:cover;border-radius:16px}@media(max-width:480px){.bkt{grid-template-columns:110px minmax(0,1fr);gap:14px}.bkt img{width:110px;height:110px}}
+#palm .fig{border-radius:22px;overflow:hidden;align-self:stretch}#palm .fig img{width:100%;height:100%;object-fit:cover}
+@media(max-width:760px){#palm .in{grid-template-columns:minmax(0,1fr)}#palm .fig img{height:300px}}@media(max-width:440px){.pests{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="palm" class="band"><div class="in">
+  <div><h2>Protect oil palm and coconut</h2>
+    <div class="pests">
+      <div><img src="img/beetle-hand.jpg" width="700" height="700" loading="lazy" alt="Rhinoceros beetle held in a hand"><h3>Rhinoceros beetle</h3><p>Adults bore into the crown and cut the young leaves, which open with V-shaped cuts.</p><p>It breeds in rotting trunks and manure heaps, so clear these along with trapping.</p></div>
+      <div><img src="img/weevil-side.jpg" width="700" height="700" loading="lazy" alt="Red palm weevil from the side"><h3>Red palm weevil</h3><p>Grubs feed inside the trunk, so damage is often seen only when the palm is already weak.</p><p>Avoid cutting or wounding the trunk. The smell of fresh wounds draws weevils.</p></div>
+    </div>
+    <div class="bkt"><img src="img/bucket-trap-plain.jpg" width="705" height="705" loading="lazy" alt="Somango bucket trap showing the side openings"><p>Each pest needs its own lure, in a separate bucket trap. Place traps a little away from the palms, not on them, and follow the number per acre on your pack.</p></div>
+  </div>
+  <div class="fig"><img src="img/oil-palm.jpg" width="1600" height="1067" loading="lazy" alt="Oil palm plantation beside a red dirt road"></div>
+</div></section>
+
+<style>
+#use .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,80px);align-items:center}
+#use .fig{border-radius:22px;overflow:hidden}#use .fig img{width:100%;height:560px;object-fit:cover}
+#use ol{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:20px}#use li h3{margin-bottom:3px}
+@media(max-width:760px){#use .in{grid-template-columns:minmax(0,1fr)}#use .fig img{height:360px}}
+</style>
+<section id="use" class="band"><div class="in">
+  <div class="fig"><img src="img/fruit-fly-trap-hanging.jpg" width="650" height="823" loading="lazy" alt="Fruit fly trap hanging in the shade beside a banana plant"></div>
+  <div><h2>Set up a fruit fly trap</h2>
+  <ol>
+    <li><h3>Fix the lure</h3><p>Open the trap and hang the lure inside. Wash your hands before touching another type of lure.</p></li>
+    <li><h3>Hang it in the shade</h3><p>Tie it to an inner branch, out of direct sun and with leaves kept clear of the entry holes.</p></li>
+    <li><h3>Start early and spread them out</h3><p>Put traps up before fruit begins to ripen, evenly across the orchard. Follow the number per acre on your pack.</p></li>
+    <li><h3>Check every week</h3><p>Count and empty the flies, and change the lure when the pack says so. Collect fallen fruit and destroy it, so new flies do not come out.</p></li>
+  </ol></div>
+</div></section>
+
+<style>
+#dealers{background:var(--green);color:#fff}#dealers .in{display:grid;gap:34px}
+.lead{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,70px);align-items:center}.lead img{width:100%;height:320px;object-fit:cover;border-radius:22px}@media(max-width:760px){.lead{grid-template-columns:minmax(0,1fr)}.lead img{height:240px}}.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}.who h3{color:var(--mango);margin-bottom:6px;font-size:27px}
+@media(max-width:760px){.who{grid-template-columns:minmax(0,1fr);gap:22px}}
+</style>
+<section id="dealers" class="band"><div class="in">
+  <div class="lead"><h2>Connecting farmers to build sustainability</h2><img src="img/farmer.jpg" width="1600" height="1067" loading="lazy" alt="Farmer planting rice seedlings by hand"></div>
+  <div class="who">
+    <div><h3>Farmers</h3><p>Tell us your crop and number of trees or acres. We help you choose the right trap and lure.</p></div>
+    <div><h3>Farmer groups</h3><p>Fruit flies move between orchards, so trapping works best when neighbours do it together. Ask about group orders.</p></div>
+    <div><h3>Dealers</h3><p>Run an agri shop or supply growers? Ask for bulk rates and dealership details in your district.</p></div>
+  </div>
+  <div><a class="btn alt" href="#enquire" data-want="Dealership or bulk order">Ask about bulk orders</a></div>
+</div></section>
+
+<style>
+#faq .in{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(20px,5vw,70px)}
+details{border-bottom:2px solid #d9efc4;padding:6px 0}summary{cursor:pointer;font:700 21px/1.3 "Baloo 2",sans-serif;padding:12px 0}details p{padding-bottom:16px}
+@media(max-width:760px){#faq .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="faq" class="band"><div class="in">
+  <h2>Common questions</h2>
+  <div>
+    <details open><summary>Will one lure catch every insect?</summary><p>No. Each lure draws only certain species. The mango fruit fly lure does not work for melon fly, and a rhinoceros beetle lure does not work for red palm weevil. Use one type of lure in each trap.</p></details>
+    <details><summary>Do lures catch females too?</summary><p>It depends on the pest. Fruit fly and Tuta absoluta lures attract mainly males, so fewer females can mate. Rhinoceros beetle and red palm weevil lures attract both males and females.</p></details>
+    <details><summary>Can I stop spraying completely?</summary><p>Traps show you when pests arrive and help bring numbers down. If damage continues, speak to your local agriculture officer before deciding on any spray.</p></details>
+    <details><summary>How should I store unused lures?</summary><p>Keep them sealed in the pack, in a cool, shaded place away from food and children. Check the expiry date before use.</p></details>
+  </div>
+</div></section>
+
+<style>
+#enquire{background:var(--pale)}#enquire .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,70px);align-items:start}
+form{background:#fff;border-radius:22px;padding:clamp(20px,3vw,34px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+label{display:grid;gap:5px;font-weight:600}input,select{width:100%;min-height:50px;border:2px solid #9dbb9f;border-radius:10px;padding:8px 12px;font:17px Mukta,"Noto Sans Telugu",sans-serif;color:var(--ink);background:#fff}
+.wide{grid-column:1/-1}.acts{display:flex;flex-wrap:wrap;gap:12px}.btn.line{background:#fff;color:var(--deep);border:2px solid var(--deep)}.btn.line:hover{background:var(--pale)}
+#msg{white-space:pre-line;background:#d9efc4;border-radius:14px 14px 14px 2px;padding:14px 16px;font-size:16px;overflow-wrap:anywhere;max-width:none}
+.reach{margin:24px 0 0;display:grid;gap:12px}.reach dt{font-size:15px;color:#3d5a43}.reach dd{margin:0;font-weight:700}
+@media(max-width:760px){#enquire .in{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="enquire" class="band"><div class="in">
+  <div><h2>Ask for a price</h2><p style="margin-top:12px">Fill in what you know. Your message is written for you, ready to send on WhatsApp.</p>
+    <dl class="reach"><div><dt>WhatsApp and phone</dt><dd id="cPhone"></dd></div><div><dt>Email</dt><dd id="cMail"></dd></div><div><dt>Address</dt><dd id="cAddr"></dd></div></dl></div>
+  <form id="form">
+    <label>Your name<input id="fName" autocomplete="name"></label>
+    <label>Village or town<input id="fPlace" autocomplete="address-level2"></label>
+    <label>Product<select id="fItem"></select></label>
+    <label>Acres or quantity<input id="fQty"></label>
+    <p id="msg" class="wide" aria-label="Your message"></p>
+    <div class="acts wide"><a class="btn" id="wa" target="_blank" rel="noopener" href="https://wa.me/">Open WhatsApp</a><button class="btn line" type="button" id="copy">Copy message</button></div>
+  </form>
+</div></section>
+
+<style>
+footer{background:var(--deep);color:#fff;padding:44px max(5vw,18px)}footer .in{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;justify-content:space-between}footer img{width:180px;height:auto;margin-bottom:8px}footer .cred{display:block;border:0;margin-top:24px;padding:0;font-size:14px}.cred summary{font:600 15px Mukta,"Noto Sans Telugu",sans-serif;padding:10px 0}.cred p{max-width:90ch}footer div div{display:flex;flex-wrap:wrap;gap:8px 24px}footer a{padding:8px 0}
+</style>
+<footer><div class="in"><section><img src="logo-white.png" alt="Somango" width="560" height="157"><p>Connecting farmers to build sustainability</p></section>
+<div><a href="#products">Products</a><a href="#pests">Pests</a><a href="#crops">Find by crop</a><a href="#palm">Palm crops</a><a href="#use">How to use</a><a href="#dealers">Dealers</a><a href="#enquire">Enquire</a></div></div>
+<details class="in cred"><summary>Photo credits</summary><p>Unsplash: mango, Boris Izmaylov; oil palm, allPhoto Bangkok; oranges, Ajmal Khan; farmer, Guru Moorthy Gokul; guava, Anisa Wulan Asri; papaya, Francis Tokede; coconut, Nipanan Lifestyle; bitter gourd, shraddha kulkarni; cucumber, Kelly Neil; tomato, Shalev Cohen; brinjal, Anna Evans; chilli, Georg Eiermann; onion, Natalia Gasiorowska. iNaturalist, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped: <a href="https://www.inaturalist.org/observations/119052136">fruit fly</a>, Doreen; <a href="https://www.inaturalist.org/observations/40021399">rhinoceros beetle</a>, Franz Anthony; <a href="https://www.inaturalist.org/observations/330848359">red palm weevil</a>, Diego González Dopico; <a href="https://www.inaturalist.org/observations/319188067">brinjal borer moth</a>, Devin, and <a href="https://www.inaturalist.org/observations/20346064">second photo</a>, Donald Hobern; <a href="https://www.inaturalist.org/observations/139535803">melon fly</a>, Rajesh Balakrishnan; <a href="https://www.inaturalist.org/observations/153416807">beetle in hand</a>, John Witton. Other insect photos: iNaturalist, CC0.</p></details></footer>
+
+<script>
+{
+/* ===== EDIT YOUR DETAILS HERE ===== */
+const CONTACT = {
+  whatsapp: "919121994888",   // country code + number, digits only, e.g. 91XXXXXXXXXX
+  email: "",
+  address: ""
+};
+const photo = (f,alt) => `<img src="img/${f}.jpg" width="900" height="900" loading="lazy" alt="${alt}">`;
+const ITEMS = [
+  {n:"Fruit fly and melon fly trap",p:"Clear dome with a yellow base. The lure hangs inside and draws the flies in. Clean it and use it again.",f:"Fruit crops, gourds, cucumber",s:photo("fruit-fly-trap","Dome trap with a yellow base hanging beside a banana plant")},
+  {n:"Fruit fly lure",p:"Draws male fruit flies into the trap, so fewer females can mate.",f:"Mango, guava, papaya, citrus",s:photo("fruit-fly","Oriental fruit fly on a leaf")},
+  {n:"Melon fly lure",p:"A different lure from the mango fly one. Use it for gourds and other vine crops.",f:"Gourds, cucumber, melons",s:photo("pest-melon-fly","Melon fly on a leaf")},
+  {n:"Rhinoceros beetle lure",p:"Draws adult beetles away from the crown. Use it in a bucket trap.",f:"Oil palm, coconut",s:photo("rhinoceros-beetle","Rhinoceros beetle seen from above")},
+  {n:"Red palm weevil lure",p:"Draws male and female weevils before they lay eggs in the palm. Use it in a bucket trap.",f:"Oil palm, coconut, date palm",s:photo("red-palm-weevil","Red palm weevil")},
+  {n:"Tuta absoluta lure",p:"For the tomato leaf miner moth. Use it in a delta or water trap to catch the males early.",f:"Tomato, brinjal, potato",s:photo("tuta-absoluta","Tuta absoluta moth")},
+  {n:"Brinjal shoot and fruit borer lure",p:"Draws the male moths. Use it in the funnel trap, and remove wilted shoots.",f:"Brinjal",s:photo("brinjal-borer","Brinjal shoot and fruit borer moth on a leaf")},
+  {n:"Funnel trap for brinjal",p:"Green funnel with a clear bag. Moths come to the lure, drop through the funnel and stay in the bag.",f:"Brinjal",s:photo("funnel-trap","Green funnel trap with a clear bag on a yellow post")},
+  {n:"Chinese citrus fly lure",p:"For a citrus fly found in some hill areas. Tell us your district and we will help confirm which fly you have.",f:"Orange, mandarin",s:photo("citrus","Oranges on the tree")},
+  {n:"Bucket trap",p:"Strong black bucket with a lid and side openings for beetles and weevils. Fit one lure and empty it regularly.",f:"Oil palm, coconut, date palm",s:photo("bucket-trap","Black bucket trap with a lid hanging at a coconut palm")},
+  {n:"Yellow sticky trap",p:"Glue sheet for small flying pests such as whitefly, aphids and leaf miner.",f:"Vegetables, nurseries, polyhouse",s:photo("yellow-sticky-trap","Yellow sticky trap covered with insects in a garden")},
+  {n:"Blue sticky trap",p:"Glue sheet in the colour that attracts thrips. Hang it just above the crop.",f:"Chilli, onion, flowers",s:photo("blue-sticky-trap","Blue sticky trap in a chilli field")}
+];
+const PESTS = [
+  ["fruit-fly","Fruit fly","Small sting marks on ripening fruit, maggots in the pulp and early fruit drop.","Fruit fly lure"],
+  ["melon-fly","Melon fly","Twisted or rotting young gourds and cucumbers, with maggots inside.","Melon fly lure"],
+  ["rhinoceros-beetle","Rhinoceros beetle","V-shaped cuts in palm leaves and bore holes in the crown.","Rhinoceros beetle lure"],
+  ["red-palm-weevil","Red palm weevil","Holes in the trunk with brown ooze or chewed fibre, and a drooping crown.","Red palm weevil lure"],
+  ["tuta","Tuta absoluta","Pale blotches on tomato leaves and pinholes in the fruit.","Tuta absoluta lure"],
+  ["brinjal-borer","Brinjal shoot and fruit borer","Wilted shoot tips and bore holes in the fruit.","Brinjal shoot and fruit borer lure"]
+];
+const CROPS = [
+  ["Mango","Oriental fruit fly","Fruit fly trap with mango fly lure","Before fruit begins to ripen",0],
+  ["Guava","Fruit flies","Fruit fly trap with mango fly lure","From early fruit growth",0],
+  ["Papaya","Fruit flies","Fruit fly trap with mango fly lure","Before fruit changes colour",0],
+  ["Oil palm","Rhinoceros beetle and red palm weevil","A separate bucket trap and lure for each pest","All year, starting with young palms",3],
+  ["Coconut","Rhinoceros beetle and red palm weevil","A separate bucket trap and lure for each pest","All year, starting with young palms",3],
+  ["Citrus","Fruit flies. The type depends on your area","Fruit fly trap with a lure matched to your fly","Before fruit changes colour",8],
+  ["Gourds","Melon fly","Fruit fly trap with melon fly lure","When flowering starts",2],
+  ["Cucumber","Melon fly","Fruit fly trap with melon fly lure","When flowering starts",2],
+  ["Tomato","Tuta absoluta (leaf miner moth) and whitefly","Tuta absoluta lure, plus yellow sticky trap for whitefly","From transplanting",5],
+  ["Brinjal","Shoot and fruit borer","Brinjal borer lure in a funnel trap","Soon after transplanting",6],
+  ["Chilli","Thrips","Blue sticky trap","Soon after transplanting",11],
+  ["Onion","Thrips","Blue sticky trap","From early leaf growth",11]
+];
+const $ = i => document.getElementById(i);
+const LANG = {"A different lure from the mango fly one. Use it for gourds and other vine crops.":["ఇది మామిడి ఈగ లూర్ కాదు, వేరే లూర్. తీగ కూరలు మరియు ఇతర తీగ పంటలకు వాడండి.","यह आम की मक्खी वाले ल्यूर से अलग ल्यूर है। कद्दू वर्गीय और दूसरी बेल वाली फसलों में लगाएँ।"],"A separate bucket trap and lure for each pest":["ప్రతి పురుగుకు వేరే బకెట్ ట్రాప్, వేరే లూర్","हर कीट के लिए अलग बकेट ट्रैप और अलग ल्यूर"],"Acres or quantity":["ఎకరాలు లేదా పరిమాణం","एकड़ या मात्रा"],"Address":["చిరునామా","पता"],"Address to be added":["చిరునామా త్వరలో","पता जल्द जोड़ा जाएगा"],"Adults bore into the crown and cut the young leaves, which open with V-shaped cuts.":["పెద్ద పురుగులు మొవ్వలోకి తొలిచి లేత ఆకులను కొరుకుతాయి. ఆకులు విచ్చుకున్నప్పుడు V ఆకారంలో కోతలు కనిపిస్తాయి.","वयस्क कीट पौधे के ऊपरी हिस्से (क्राउन) में छेद करके नई पत्तियाँ काटते हैं। पत्तियाँ खुलने पर V आकार के कटाव दिखते हैं।"],"All year, starting with young palms":["సంవత్సరం పొడవునా, చిన్న చెట్ల నుంచే మొదలుపెట్టి","पूरे साल, छोटे पेड़ों से ही शुरू करें"],"Ask about bulk orders":["బల్క్ ఆర్డర్ల గురించి అడగండి","थोक ऑर्डर के बारे में पूछें"],"Ask for a price":["ధర అడగండి","कीमत पूछें"],"Ask for price":["ధర అడగండి","कीमत पूछें"],"Ask for the lure":["ఈ లూర్ అడగండి","यह ल्यूर माँगें"],"Ask for today’s price, pack size and delivery to your village or shop.":["ఈరోజు ధర, ప్యాక్ సైజు, మీ ఊరికి లేదా దుకాణానికి డెలివరీ గురించి అడగండి.","आज की कीमत, पैक साइज़ और अपने गाँव या दुकान तक डिलीवरी के बारे में पूछें।"],"Avoid cutting or wounding the trunk. The smell of fresh wounds draws weevils.":["కాండాన్ని నరకడం లేదా గాయపరచడం చేయకండి. తాజా గాయాల వాసనకు ముక్కు పురుగులు వస్తాయి.","तने को काटने या चोट पहुँचाने से बचें। ताज़ा घाव की गंध घुन को खींचती है।"],"Before fruit begins to ripen":["కాయలు పండడం మొదలయ్యే ముందే","फल पकना शुरू होने से पहले"],"Before fruit changes colour":["కాయ రంగు మారే ముందే","फल का रंग बदलने से पहले"],"Black bucket trap with a lid hanging at a coconut palm":["కొబ్బరి చెట్టు దగ్గర వేలాడుతున్న మూతతో నల్ల బకెట్ ట్రాప్","नारियल के पेड़ पर लटका ढक्कन वाला काला बकेट ट्रैप"],"Blue sticky trap":["నీలి జిగురు అట్ట","नीला चिपचिपा ट्रैप"],"Blue sticky trap in a chilli field":["మిరప తోటలో నీలి జిగురు అట్ట","मिर्च के खेत में नीला चिपचिपा ट्रैप"],"Brinjal":["వంకాయ","बैंगन"],"Brinjal borer lure in a funnel trap":["ఫన్నెల్ ట్రాప్‌లో వంకాయ తొలుచు పురుగు లూర్","फ़नल ट्रैप में बैंगन छेदक ल्यूर"],"Brinjal shoot and fruit borer":["వంకాయ కొమ్మ, కాయ తొలుచు పురుగు","बैंगन का तना और फल छेदक"],"Brinjal shoot and fruit borer lure":["వంకాయ కొమ్మ, కాయ తొలుచు పురుగు లూర్","बैंगन तना और फल छेदक ल्यूर"],"Brinjal shoot and fruit borer moth on a leaf":["ఆకుపై వంకాయ తొలుచు పురుగు రెక్కల పురుగు","पत्ती पर बैंगन छेदक का पतंगा"],"Bucket trap":["బకెట్ ట్రాప్","बकेट ट्रैप"],"Can I stop spraying completely?":["మందులు పిచికారీ పూర్తిగా ఆపేయవచ్చా?","क्या मैं छिड़काव पूरी तरह बंद कर सकता हूँ?"],"Check every week":["ప్రతి వారం చూడండి","हर हफ़्ते जाँचें"],"Chilli":["మిరప","मिर्च"],"Chinese citrus fly lure":["చైనీస్ సిట్రస్ ఈగ లూర్","चाइनीज़ सिट्रस मक्खी ल्यूर"],"Citrus":["నిమ్మజాతి","नींबू वर्गीय"],"Clear dome with a yellow base. The lure hangs inside and draws the flies in. Clean it and use it again.":["పసుపు అడుగుతో పారదర్శక గుమ్మటం. లోపల వేలాడే లూర్ ఈగలను లోపలికి లాగుతుంది. శుభ్రం చేసి మళ్ళీ వాడుకోవచ్చు.","पीले तले वाला पारदर्शी गुंबद। अंदर लटका ल्यूर मक्खियों को अंदर खींचता है। साफ़ करके दोबारा इस्तेमाल करें।"],"Coconut":["కొబ్బరి","नारियल"],"Common questions":["సాధారణ ప్రశ్నలు","आम सवाल"],"Connecting farmers to build sustainability":["రైతులను కలుపుతూ, సుస్థిర వ్యవసాయం వైపు","किसानों को जोड़कर, टिकाऊ खेती की ओर"],"Copy message":["సందేశం కాపీ చేయండి","संदेश कॉपी करें"],"Copied":["కాపీ అయింది","कॉपी हो गया"],"Selected, now copy":["ఎంచుకున్నాం, ఇప్పుడు కాపీ చేయండి","चुन लिया, अब कॉपी करें"],"Count and empty the flies, and change the lure when the pack says so. Collect fallen fruit and destroy it, so new flies do not come out.":["ఈగలను లెక్కించి ఖాళీ చేయండి. ప్యాక్‌పై చెప్పినప్పుడు లూర్ మార్చండి. కింద పడిన కాయలను ఏరి నాశనం చేయండి, కొత్త ఈగలు రాకుండా.","मक्खियाँ गिनें और खाली करें, और पैक पर लिखे समय पर ल्यूर बदलें। गिरे फल इकट्ठा करके नष्ट करें, ताकि नई मक्खियाँ न निकलें।"],"Crop":["పంట","फसल"],"Cucumber":["దోసకాయ","खीरा"],"Dealers":["డీలర్లు","डीलर"],"Dealership or bulk order":["డీలర్‌షిప్ లేదా బల్క్ ఆర్డర్","डीलरशिप या थोक ऑर्डर"],"Different pests come to different lures and colours. Choose your crop to see what suits it.":["ఒక్కో పురుగు ఒక్కో లూర్‌కు, రంగుకు వస్తుంది. మీ పంటను ఎంచుకుని దానికి ఏది సరిపోతుందో చూడండి.","अलग-अलग कीट अलग ल्यूर और रंगों की ओर आते हैं। अपनी फसल चुनें और देखें कि उसके लिए क्या सही है।"],"Do lures catch females too?":["లూర్‌కు ఆడ పురుగులు కూడా వస్తాయా?","क्या ल्यूर मादा कीटों को भी पकड़ता है?"],"Dome trap with a yellow base hanging beside a banana plant":["అరటి మొక్క దగ్గర వేలాడుతున్న పసుపు అడుగు గుమ్మటం ట్రాప్","केले के पौधे के पास लटका पीले तले वाला गुंबद ट्रैप"],"Draws adult beetles away from the crown. Use it in a bucket trap.":["పెద్ద పురుగులను మొవ్వ నుంచి దూరంగా లాగుతుంది. బకెట్ ట్రాప్‌లో వాడండి.","वयस्क भृंगों को पेड़ के ऊपरी हिस्से से दूर खींचता है। बकेट ट्रैप में लगाएँ।"],"Draws male and female weevils before they lay eggs in the palm. Use it in a bucket trap.":["చెట్టులో గుడ్లు పెట్టక ముందే మగ, ఆడ ముక్కు పురుగులను లాగుతుంది. బకెట్ ట్రాప్‌లో వాడండి.","पेड़ में अंडे देने से पहले नर और मादा घुन दोनों को खींचता है। बकेट ट्रैप में लगाएँ।"],"Draws male fruit flies into the trap, so fewer females can mate.":["మగ పండు ఈగలను ట్రాప్‌లోకి లాగుతుంది, దాంతో ఆడ ఈగలు తక్కువగా జతకడతాయి.","नर फल मक्खियों को ट्रैप में खींचता है, जिससे कम मादाएँ प्रजनन कर पाती हैं।"],"Draws the male moths. Use it in the funnel trap, and remove wilted shoots.":["మగ రెక్కల పురుగులను లాగుతుంది. ఫన్నెల్ ట్రాప్‌లో వాడండి, వాడిపోయిన కొమ్మలను తీసేయండి.","नर पतंगों को खींचता है। फ़नल ट्रैप में लगाएँ और मुरझाई टहनियाँ तोड़ दें।"],"Each pest needs its own lure, in a separate bucket trap. Place traps a little away from the palms, not on them, and follow the number per acre on your pack.":["ప్రతి పురుగుకు సొంత లూర్ కావాలి, వేరే బకెట్ ట్రాప్‌లో. ట్రాప్‌లను చెట్లకు కాకుండా కొంచెం దూరంగా పెట్టండి. ఎకరాకు ఎన్ని అనేది ప్యాక్‌పై చూడండి.","हर कीट को अपना ल्यूर, अलग बकेट ट्रैप में चाहिए। ट्रैप पेड़ों पर नहीं, उनसे थोड़ी दूरी पर लगाएँ, और प्रति एकड़ संख्या पैक पर देखें।"],"Eggs":["గుడ్లు","अंडे"],"Email":["ఈమెయిల్","ईमेल"],"Email to be added":["ఈమెయిల్ త్వరలో","ईमेल जल्द जोड़ा जाएगा"],"Enquire":["సంప్రదించండి","पूछताछ करें"],"Farmer groups":["రైతు సంఘాలు","किसान समूह"],"Farmer planting rice seedlings by hand":["చేతితో వరి నారు నాటుతున్న రైతు","हाथ से धान की रोपाई करता किसान"],"Farmers":["రైతులు","किसान"],"Fill in what you know. Your message is written for you, ready to send on WhatsApp.":["మీకు తెలిసింది నింపండి. మీ సందేశం తయారవుతుంది, వాట్సాప్‌లో పంపడానికి సిద్ధంగా.","जो पता हो वह भरें। आपका संदेश अपने आप बन जाएगा, व्हाट्सऐप पर भेजने के लिए तैयार।"],"Find by crop":["పంట ప్రకారం చూడండి","फसल से खोजें"],"Fix the lure":["లూర్ పెట్టండి","ल्यूर लगाएँ"],"For a citrus fly found in some hill areas. Tell us your district and we will help confirm which fly you have.":["కొన్ని కొండ ప్రాంతాల్లో కనిపించే నిమ్మజాతి ఈగ కోసం. మీ జిల్లా చెప్పండి, మీ దగ్గర ఏ ఈగ ఉందో తెలుసుకోవడంలో సాయం చేస్తాం.","कुछ पहाड़ी इलाकों में मिलने वाली नींबू वर्गीय मक्खी के लिए। अपना ज़िला बताएँ, हम पहचानने में मदद करेंगे कि कौन सी मक्खी है।"],"For the tomato leaf miner moth. Use it in a delta or water trap to catch the males early.":["టమాటా ఆకు తొలుచు రెక్కల పురుగు కోసం. మగ పురుగులను ముందే పట్టడానికి డెల్టా లేదా నీటి ట్రాప్‌లో వాడండి.","टमाटर के पत्ती सुरंगक पतंगे के लिए। नरों को जल्दी पकड़ने के लिए डेल्टा या पानी वाले ट्रैप में लगाएँ।"],"For: Brinjal":["పంట: వంకాయ","फसल: बैंगन"],"For: Chilli, onion, flowers":["పంటలు: మిరప, ఉల్లి, పూలు","फसलें: मिर्च, प्याज़, फूल"],"For: Fruit crops, gourds, cucumber":["పంటలు: పండ్ల తోటలు, తీగ కూరలు, దోసకాయ","फसलें: फल वाली फसलें, कद्दू वर्गीय, खीरा"],"For: Gourds, cucumber, melons":["పంటలు: తీగ కూరలు, దోసకాయ, పుచ్చ","फसलें: कद्दू वर्गीय, खीरा, खरबूजा-तरबूज"],"For: Mango, guava, papaya, citrus":["పంటలు: మామిడి, జామ, బొప్పాయి, నిమ్మజాతి","फसलें: आम, अमरूद, पपीता, नींबू वर्गीय"],"For: Oil palm, coconut":["పంటలు: ఆయిల్ పామ్, కొబ్బరి","फसलें: ऑयल पाम, नारियल"],"For: Oil palm, coconut, date palm":["పంటలు: ఆయిల్ పామ్, కొబ్బరి, ఖర్జూరం","फसलें: ऑयल पाम, नारियल, खजूर"],"For: Orange, mandarin":["పంటలు: బత్తాయి, కమలా","फसलें: संतरा, किन्नू"],"For: Tomato, brinjal, potato":["పంటలు: టమాటా, వంకాయ, బంగాళదుంప","फसलें: टमाटर, बैंगन, आलू"],"For: Vegetables, nurseries, polyhouse":["పంటలు: కూరగాయలు, నర్సరీలు, పాలీహౌస్","फसलें: सब्ज़ियाँ, नर्सरी, पॉलीहाउस"],"From early fruit growth":["కాయ పెరగడం మొదలైనప్పటి నుంచి","फल बढ़ना शुरू होते ही"],"From early leaf growth":["ఆకులు పెరగడం మొదలైనప్పటి నుంచి","पत्तियाँ बढ़ना शुरू होते ही"],"From transplanting":["నాటిన రోజు నుంచి","रोपाई से ही"],"Fruit drop":["కాయ రాలడం","फल गिरना"],"Fruit flies":["పండు ఈగలు","फल मक्खियाँ"],"Fruit flies move between orchards, so trapping works best when neighbours do it together. Ask about group orders.":["పండు ఈగలు ఒక తోట నుంచి మరో తోటకు వెళ్తాయి. అందుకే పక్క రైతులంతా కలిసి ట్రాప్‌లు పెడితే బాగా పనిచేస్తుంది. గ్రూప్ ఆర్డర్ల గురించి అడగండి.","फल मक्खियाँ एक बाग से दूसरे बाग में जाती हैं, इसलिए पड़ोसी मिलकर ट्रैप लगाएँ तो सबसे अच्छा काम करता है। समूह ऑर्डर के बारे में पूछें।"],"Fruit flies. The type depends on your area":["పండు ఈగలు. ఏ రకమో మీ ప్రాంతంపై ఆధారపడుతుంది","फल मक्खियाँ। किस्म आपके इलाके पर निर्भर है"],"Fruit fly":["పండు ఈగ","फल मक्खी"],"Fruit fly and melon fly trap":["పండు ఈగ, పుచ్చ ఈగ ట్రాప్","फल मक्खी और कद्दू मक्खी ट्रैप"],"Fruit fly lure":["పండు ఈగ లూర్","फल मक्खी ल्यूर"],"Fruit fly trap hanging in the shade beside a banana plant":["అరటి మొక్క దగ్గర నీడలో వేలాడుతున్న పండు ఈగ ట్రాప్","केले के पौधे के पास छाँव में लटका फल मक्खी ट्रैप"],"Fruit fly trap with a lure matched to your fly":["మీ ఈగకు సరిపోయే లూర్‌తో పండు ఈగ ట్రాప్","आपकी मक्खी के हिसाब से ल्यूर वाला फल मक्खी ट्रैप"],"Fruit fly trap with mango fly lure":["మామిడి ఈగ లూర్‌తో పండు ఈగ ట్రాప్","आम मक्खी ल्यूर के साथ फल मक्खी ट्रैप"],"Fruit fly trap with melon fly lure":["పుచ్చ ఈగ లూర్‌తో పండు ఈగ ట్రాప్","कद्दू मक्खी ल्यूर के साथ फल मक्खी ट्रैप"],"Funnel trap for brinjal":["వంకాయకు ఫన్నెల్ ట్రాప్","बैंगन के लिए फ़नल ट्रैप"],"Glue sheet for small flying pests such as whitefly, aphids and leaf miner.":["తెల్లదోమ, పేనుబంక, ఆకు తొలుచు పురుగు లాంటి చిన్న ఎగిరే పురుగుల కోసం జిగురు అట్ట.","सफेद मक्खी, माहू और पत्ती सुरंगक जैसे छोटे उड़ने वाले कीटों के लिए चिपचिपी शीट।"],"Glue sheet in the colour that attracts thrips. Hang it just above the crop.":["తామర పురుగులను ఆకర్షించే రంగులో జిగురు అట్ట. పంటకు కొంచెం పైన వేలాడదీయండి.","थ्रिप्स को खींचने वाले रंग की चिपचिपी शीट। फसल से थोड़ा ऊपर लटकाएँ।"],"Gourds":["తీగ కూరలు","कद्दू वर्गीय"],"Green funnel trap with a clear bag on a yellow post":["పసుపు కర్రపై పారదర్శక సంచితో ఆకుపచ్చ ఫన్నెల్ ట్రాప్","पीले खंभे पर पारदर्शी थैली वाला हरा फ़नल ट्रैप"],"Green funnel with a clear bag. Moths come to the lure, drop through the funnel and stay in the bag.":["పారదర్శక సంచితో ఆకుపచ్చ ఫన్నెల్. రెక్కల పురుగులు లూర్‌కు వచ్చి, ఫన్నెల్ ద్వారా సంచిలో పడి అక్కడే ఉండిపోతాయి.","पारदर्शी थैली वाला हरा फ़नल। पतंगे ल्यूर की ओर आते हैं, फ़नल से गिरकर थैली में फँस जाते हैं।"],"Grubs feed inside the trunk, so damage is often seen only when the palm is already weak.":["లార్వాలు కాండం లోపల తింటాయి. అందుకే చెట్టు బలహీనపడిన తర్వాతే నష్టం కనిపిస్తుంది.","सूँडियाँ तने के अंदर खाती हैं, इसलिए नुकसान अक्सर तब दिखता है जब पेड़ कमज़ोर हो चुका होता है।"],"Guava":["జామ","अमरूद"],"Hang it in the shade":["నీడలో వేలాడదీయండి","छाँव में लटकाएँ"],"Holes in the trunk with brown ooze or chewed fibre, and a drooping crown.":["కాండంపై రంధ్రాలు, వాటి నుంచి గోధుమ రంగు ద్రవం లేదా నమిలిన పీచు, వాలిపోయిన మొవ్వ.","तने में छेद, उनसे भूरा रिसाव या चबाया रेशा, और झुका हुआ ऊपरी हिस्सा।"],"How should I store unused lures?":["వాడని లూర్‌లను ఎలా దాచాలి?","बचे हुए ल्यूर कैसे रखें?"],"How to use":["ఎలా వాడాలి","कैसे इस्तेमाल करें"],"It breeds in rotting trunks and manure heaps, so clear these along with trapping.":["ఇవి కుళ్ళిన దుంగలు, ఎరువు కుప్పల్లో పెరుగుతాయి. ట్రాప్‌లతో పాటు వాటిని కూడా శుభ్రం చేయండి.","यह सड़ते तनों और खाद के ढेरों में पनपता है, इसलिए ट्रैप के साथ इन्हें भी साफ़ करें।"],"It depends on the pest. Fruit fly and Tuta absoluta lures attract mainly males, so fewer females can mate. Rhinoceros beetle and red palm weevil lures attract both males and females.":["పురుగును బట్టి ఉంటుంది. పండు ఈగ, టుటా లూర్‌లకు ఎక్కువగా మగ పురుగులే వస్తాయి, దాంతో ఆడవి తక్కువగా జతకడతాయి. కొమ్ము పురుగు, ఎర్ర ముక్కు పురుగు లూర్‌లకు మగ, ఆడ రెండూ వస్తాయి.","यह कीट पर निर्भर है। फल मक्खी और टूटा ल्यूर ज़्यादातर नरों को खींचते हैं, जिससे कम मादाएँ प्रजनन करती हैं। गैंडा भृंग और लाल ताड़ घुन ल्यूर नर और मादा दोनों को खींचते हैं।"],"Keep them sealed in the pack, in a cool, shaded place away from food and children. Check the expiry date before use.":["ప్యాక్‌లో సీల్ చేసి, చల్లని నీడ ఉన్న చోట, ఆహారానికి, పిల్లలకు దూరంగా ఉంచండి. వాడే ముందు గడువు తేదీ చూడండి.","पैक में बंद रखें, ठंडी छायादार जगह पर, खाने और बच्चों से दूर। इस्तेमाल से पहले एक्सपायरी तारीख देखें।"],"Lure photos show the pest or crop, not the pack.":["లూర్ ఫోటోల్లో పురుగు లేదా పంట ఉంది, ప్యాక్ కాదు.","ल्यूर की फ़ोटो में कीट या फसल है, पैक नहीं।"],"Maggots":["పురుగులు","इल्लियाँ"],"Main":["ముఖ్య","मुख्य"],"Main pest to trap":["పట్టాల్సిన ముఖ్య పురుగు","पकड़ने वाला मुख्य कीट"],"Mango":["మామిడి","आम"],"Match the photo and the damage, then ask for the right lure.":["ఫోటో, నష్టం పోల్చి చూసి, సరైన లూర్ అడగండి.","फ़ोटो और नुकसान मिलाएँ, फिर सही ल्यूर माँगें।"],"Melon fly":["పుచ్చ ఈగ","कद्दू मक्खी"],"Melon fly lure":["పుచ్చ ఈగ లూర్","कद्दू मक्खी ल्यूर"],"Melon fly on a leaf":["ఆకుపై పుచ్చ ఈగ","पत्ती पर कद्दू मक्खी"],"More flies":["మరిన్ని ఈగలు","और मक्खियाँ"],"New adults come out and start again. Trapping early breaks this cycle.":["కొత్త ఈగలు బయటకు వచ్చి మళ్ళీ మొదలుపెడతాయి. ముందే ట్రాప్ పెడితే ఈ చక్రం ఆగుతుంది.","नई मक्खियाँ निकलकर फिर शुरू करती हैं। जल्दी ट्रैप लगाने से यह चक्र टूटता है।"],"No. Each lure draws only certain species. The mango fruit fly lure does not work for melon fly, and a rhinoceros beetle lure does not work for red palm weevil. Use one type of lure in each trap.":["లేదు. ప్రతి లూర్ కొన్ని పురుగులనే ఆకర్షిస్తుంది. మామిడి ఈగ లూర్ పుచ్చ ఈగకు పనిచేయదు, కొమ్ము పురుగు లూర్ ఎర్ర ముక్కు పురుగుకు పనిచేయదు. ఒక ట్రాప్‌లో ఒకే రకం లూర్ పెట్టండి.","नहीं। हर ल्यूर कुछ ही कीटों को खींचता है। आम मक्खी ल्यूर कद्दू मक्खी पर काम नहीं करता, और गैंडा भृंग ल्यूर लाल ताड़ घुन पर नहीं। हर ट्रैप में एक ही तरह का ल्यूर लगाएँ।"],"Not sure, please advise":["తెలియదు, సలహా ఇవ్వండి","पता नहीं, सलाह दें"],"Number to be added":["నంబర్ త్వరలో","नंबर जल्द जोड़ा जाएगा"],"Oil palm":["ఆయిల్ పామ్","ऑयल पाम"],"Oil palm plantation beside a red dirt road":["ఎర్ర మట్టి దారి పక్కన ఆయిల్ పామ్ తోట","लाल मिट्टी की सड़क के पास ऑयल पाम का बाग"],"One fly under the skin can spoil the whole mango":["తొక్క కింద ఒక్క ఈగ చాలు, మామిడి కాయ మొత్తం పాడవుతుంది","छिलके के नीचे एक मक्खी पूरा आम खराब कर सकती है"],"Onion":["ఉల్లి","प्याज़"],"Open WhatsApp":["వాట్సాప్ తెరవండి","व्हाट्सऐप खोलें"],"Open the trap and hang the lure inside. Wash your hands before touching another type of lure.":["ట్రాప్ తెరిచి లూర్‌ను లోపల వేలాడదీయండి. వేరే రకం లూర్ ముట్టుకునే ముందు చేతులు కడుక్కోండి.","ट्रैप खोलें और ल्यूर अंदर लटकाएँ। दूसरी तरह का ल्यूर छूने से पहले हाथ धो लें।"],"Oranges on the tree":["చెట్టుపై కమలా పండ్లు","पेड़ पर संतरे"],"Oriental fruit fly":["ఓరియంటల్ పండు ఈగ","ओरिएंटल फल मक्खी"],"Oriental fruit fly on a leaf":["ఆకుపై ఓరియంటల్ పండు ఈగ","पत्ती पर ओरिएंटल फल मक्खी"],"Pale blotches on tomato leaves and pinholes in the fruit.":["టమాటా ఆకులపై తెల్లటి మచ్చలు, కాయలపై చిన్న రంధ్రాలు.","टमाटर की पत्तियों पर पीले-सफेद धब्बे और फल में बारीक छेद।"],"Palm crops":["పామ్ పంటలు","ताड़ वाली फसलें"],"Papaya":["బొప్పాయి","पपीता"],"Pests":["పురుగులు","कीट"],"Product":["ఉత్పత్తి","उत्पाद"],"Products":["ఉత్పత్తులు","उत्पाद"],"Protect oil palm and coconut":["ఆయిల్ పామ్, కొబ్బరిని కాపాడండి","ऑयल पाम और नारियल को बचाएँ"],"Put traps up before fruit begins to ripen, evenly across the orchard. Follow the number per acre on your pack.":["కాయలు పండడం మొదలయ్యే ముందే తోట మొత్తం సమానంగా ట్రాప్‌లు పెట్టండి. ఎకరాకు ఎన్ని అనేది ప్యాక్‌పై చూడండి.","फल पकना शुरू होने से पहले पूरे बाग में बराबर दूरी पर ट्रैप लगाएँ। प्रति एकड़ संख्या पैक पर देखें।"],"Red palm weevil":["ఎర్ర ముక్కు పురుగు","लाल ताड़ घुन"],"Red palm weevil from the side":["పక్క నుంచి ఎర్ర ముక్కు పురుగు","बगल से लाल ताड़ घुन"],"Red palm weevil lure":["ఎర్ర ముక్కు పురుగు లూర్","लाल ताड़ घुन ल्यूर"],"Rhinoceros beetle":["కొమ్ము పురుగు","गैंडा भृंग"],"Rhinoceros beetle and red palm weevil":["కొమ్ము పురుగు, ఎర్ర ముక్కు పురుగు","गैंडा भृंग और लाल ताड़ घुन"],"Rhinoceros beetle held in a hand":["చేతిలో కొమ్ము పురుగు","हाथ में गैंडा भृंग"],"Rhinoceros beetle lure":["కొమ్ము పురుగు లూర్","गैंडा भृंग ल्यूर"],"Rhinoceros beetle seen from above":["పై నుంచి కొమ్ము పురుగు","ऊपर से गैंडा भृंग"],"Run an agri shop or supply growers? Ask for bulk rates and dealership details in your district.":["ఎరువుల దుకాణం ఉందా, లేదా రైతులకు సరఫరా చేస్తారా? మీ జిల్లాలో బల్క్ ధరలు, డీలర్‌షిప్ వివరాలు అడగండి.","खाद-बीज की दुकान चलाते हैं या किसानों को माल देते हैं? अपने ज़िले में थोक दाम और डीलरशिप की जानकारी माँगें।"],"See products":["ఉత్పత్తులు చూడండి","उत्पाद देखें"],"Set up a fruit fly trap":["పండు ఈగ ట్రాప్ ఎలా పెట్టాలి","फल मक्खी ट्रैप कैसे लगाएँ"],"Shoot and fruit borer":["కొమ్మ, కాయ తొలుచు పురుగు","तना और फल छेदक"],"Small sting marks on ripening fruit, maggots in the pulp and early fruit drop.":["పండుతున్న కాయలపై చిన్న కాటు గుర్తులు, గుజ్జులో పురుగులు, కాయలు ముందే రాలడం.","पकते फल पर छोटे डंक के निशान, गूदे में इल्लियाँ और फल का जल्दी गिरना।"],"Somango bucket trap showing the side openings":["పక్క రంధ్రాలు కనిపిస్తున్న సోమాంగో బకెట్ ట్రాప్","किनारे के छेद दिखाता Somango बकेट ट्रैप"],"Somango home":["సోమాంగో హోమ్","Somango होम"],"Soon after transplanting":["నాటిన వెంటనే","रोपाई के तुरंत बाद"],"Start early and spread them out":["ముందే మొదలుపెట్టి, సమానంగా పెట్టండి","जल्दी शुरू करें और फैलाकर लगाएँ"],"Stop fruit flies before they reach your mangoes":["పండు ఈగలను మీ మామిడి కాయల దగ్గరకు రాకముందే ఆపండి","फल मक्खियों को आपके आमों तक पहुँचने से पहले रोकें"],"Strong black bucket with a lid and side openings for beetles and weevils. Fit one lure and empty it regularly.":["కొమ్ము పురుగులు, ముక్కు పురుగుల కోసం మూత, పక్క రంధ్రాలతో గట్టి నల్ల బకెట్. ఒక లూర్ పెట్టి తరచూ ఖాళీ చేయండి.","भृंग और घुन के लिए ढक्कन और किनारे के छेद वाली मज़बूत काली बाल्टी। एक ल्यूर लगाएँ और नियमित खाली करें।"],"Tell us your crop and number of trees or acres. We help you choose the right trap and lure.":["మీ పంట, చెట్ల సంఖ్య లేదా ఎకరాలు చెప్పండి. సరైన ట్రాప్, లూర్ ఎంచుకోవడంలో సాయం చేస్తాం.","अपनी फसल और पेड़ों की संख्या या एकड़ बताएँ। हम सही ट्रैप और ल्यूर चुनने में मदद करेंगे।"],"The female fly pierces the skin and lays eggs inside the fruit.":["ఆడ ఈగ తొక్కకు రంధ్రం చేసి కాయ లోపల గుడ్లు పెడుతుంది.","मादा मक्खी छिलके में छेद करके फल के अंदर अंडे देती है।"],"The fruit rots and falls. The maggots move into the soil to pupate.":["కాయ కుళ్ళి రాలిపోతుంది. పురుగులు మట్టిలోకి వెళ్ళి కోశస్థ దశకు మారతాయి.","फल सड़कर गिर जाता है। इल्लियाँ मिट्टी में जाकर प्यूपा बनती हैं।"],"They hatch and feed on the pulp, where a spray cannot easily reach.":["గుడ్ల నుంచి బయటకు వచ్చి గుజ్జును తింటాయి, అక్కడ మందు సులువుగా చేరదు.","अंडों से निकलकर गूदा खाती हैं, जहाँ छिड़काव आसानी से नहीं पहुँचता।"],"Thrips":["తామర పురుగులు","थ्रिप्स"],"Tie it to an inner branch, out of direct sun and with leaves kept clear of the entry holes.":["లోపలి కొమ్మకు కట్టండి, నేరుగా ఎండ పడకుండా. లోపలికి వెళ్ళే రంధ్రాలకు ఆకులు అడ్డు రాకుండా చూడండి.","अंदर की डाल पर बाँधें, सीधी धूप से दूर, और ध्यान रखें कि पत्तियाँ प्रवेश छेद न ढकें।"],"Tomato":["టమాటా","टमाटर"],"Traps and lures for mango, palm, vegetable and citrus crops. Made simple for every farmer, from ten trees to a full orchard.":["మామిడి, పామ్, కూరగాయలు, నిమ్మజాతి పంటల కోసం ట్రాప్‌లు, లూర్‌లు. పది చెట్ల నుంచి పెద్ద తోట వరకు, ప్రతి రైతుకు సులువుగా.","आम, ताड़, सब्ज़ी और नींबू वर्गीय फसलों के लिए ट्रैप और ल्यूर। दस पेड़ों से पूरे बाग तक, हर किसान के लिए आसान।"],"Traps show you when pests arrive and help bring numbers down. If damage continues, speak to your local agriculture officer before deciding on any spray.":["పురుగులు ఎప్పుడు వస్తున్నాయో ట్రాప్‌లు చూపిస్తాయి, వాటి సంఖ్య తగ్గిస్తాయి. నష్టం కొనసాగితే, మందు పిచికారీ నిర్ణయం ముందు మీ వ్యవసాయ అధికారిని సంప్రదించండి.","ट्रैप बताते हैं कि कीट कब आ रहे हैं और उनकी संख्या घटाते हैं। नुकसान जारी रहे तो छिड़काव का फ़ैसला लेने से पहले अपने कृषि अधिकारी से बात करें।"],"Tuta absoluta":["టుటా అబ్సొల్యూటా","टूटा एब्सोल्यूटा"],"Tuta absoluta (leaf miner moth) and whitefly":["టుటా అబ్సొల్యూటా (ఆకు తొలుచు రెక్కల పురుగు), తెల్లదోమ","टूटा एब्सोल्यूटा (पत्ती सुरंगक पतंगा) और सफेद मक्खी"],"Tuta absoluta lure":["టుటా అబ్సొల్యూటా లూర్","टूटा एब्सोल्यूटा ल्यूर"],"Tuta absoluta lure, plus yellow sticky trap for whitefly":["టుటా లూర్, తెల్లదోమకు పసుపు జిగురు అట్ట కూడా","टूटा ल्यूर, साथ में सफेद मक्खी के लिए पीला चिपचिपा ट्रैप"],"Tuta absoluta moth":["టుటా అబ్సొల్యూటా రెక్కల పురుగు","टूटा एब्सोल्यूटा पतंगा"],"Twisted or rotting young gourds and cucumbers, with maggots inside.":["వంకర తిరిగిన లేదా కుళ్ళుతున్న లేత కాయలు, లోపల పురుగులు.","टेढ़े या सड़ते छोटे कद्दू वर्गीय फल और खीरे, अंदर इल्लियाँ।"],"Two ripening mangoes hanging from a branch":["కొమ్మకు వేలాడుతున్న రెండు మామిడి కాయలు","डाल पर लटके दो पकते आम"],"V-shaped cuts in palm leaves and bore holes in the crown.":["ఆకులపై V ఆకారపు కోతలు, మొవ్వలో రంధ్రాలు.","पत्तियों पर V आकार के कटाव और ऊपरी हिस्से में छेद।"],"Village or town":["ఊరు లేదా పట్టణం","गाँव या शहर"],"What are you growing?":["మీరు ఏ పంట వేశారు?","आप क्या उगा रहे हैं?"],"What to use":["ఏం వాడాలి","क्या इस्तेमाल करें"],"WhatsApp and phone":["వాట్సాప్, ఫోన్","व्हाट्सऐप और फ़ोन"],"When flowering starts":["పూత మొదలైనప్పుడు","फूल आना शुरू होते ही"],"When to put it up":["ఎప్పుడు పెట్టాలి","कब लगाएँ"],"Which pest is in your field?":["మీ పొలంలో ఏ పురుగు ఉంది?","आपके खेत में कौन सा कीट है?"],"Will one lure catch every insect?":["ఒక్క లూర్ అన్ని పురుగులను పడుతుందా?","क्या एक ल्यूर हर कीट को पकड़ लेगा?"],"Wilted shoot tips and bore holes in the fruit.":["వాడిపోయిన కొమ్మ చివర్లు, కాయలపై రంధ్రాలు.","मुरझाई टहनियों के सिरे और फल में छेद।"],"Yellow sticky trap":["పసుపు జిగురు అట్ట","पीला चिपचिपा ट्रैप"],"Yellow sticky trap covered with insects in a garden":["పురుగులతో నిండిన పసుపు జిగురు అట్ట","कीटों से भरा पीला चिपचिपा ट्रैप"],"Your message":["మీ సందేశం","आपका संदेश"],"Your name":["మీ పేరు","आपका नाम"],"Hello Somango, I would like the price for:":["నమస్తే సోమాంగో, దీని ధర తెలుసుకోవాలి:","नमस्ते Somango, मुझे इसकी कीमत जाननी है:"],"Hello Somango, my enquiry:":["నమస్తే సోమాంగో, నా విచారణ:","नमस्ते Somango, मेरी पूछताछ:"],"Name:":["పేరు:","नाम:"],"Place:":["ఊరు:","जगह:"],"Acres or quantity:":["ఎకరాలు లేదా పరిమాణం:","एकड़ या मात्रा:"],"Language":["భాష","भाषा"],"Mango crop":["మామిడి పంట","आम की फसल"],"Guava crop":["జామ పంట","अमरूद की फसल"],"Papaya crop":["బొప్పాయి పంట","पपीता की फसल"],"Oil palm crop":["ఆయిల్ పామ్ పంట","ऑयल पाम की फसल"],"Coconut crop":["కొబ్బరి పంట","नारियल की फसल"],"Citrus crop":["నిమ్మజాతి పంట","नींबू वर्गीय की फसल"],"Gourds crop":["తీగ కూరలు పంట","कद्दू वर्गीय की फसल"],"Cucumber crop":["దోసకాయ పంట","खीरा की फसल"],"Tomato crop":["టమాటా పంట","टमाटर की फसल"],"Brinjal crop":["వంకాయ పంట","बैंगन की फसल"],"Chilli crop":["మిరప పంట","मिर्च की फसल"],"Onion crop":["ఉల్లి పంట","प्याज़ की फसल"]};
+let lang = 'en';
+const T = k => lang==='en' ? k : (LANG[k] ? LANG[k][lang==='te'?0:1] : k);
+const ORIG = new WeakMap(), ATTR = ['alt','aria-label','placeholder'];
+const tr = root => {
+  if (root.nodeType===3) root = root.parentNode; if (!root || root.closest?.('script,style,.cred,.lang')) return;
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {acceptNode:n=>n.parentElement.closest('script,style,.cred,.lang,#msg')?2:1});
+  let n; while (n = w.nextNode()) {
+    if (!ORIG.has(n)) { const k=n.nodeValue.trim(); if(!k) continue; ORIG.set(n,[n.nodeValue,k]); }
+    const [o,k] = ORIG.get(n); n.nodeValue = lang==='en' ? o : o.replace(k, T(k));
+  }
+  (root.querySelectorAll ? [root,...root.querySelectorAll('[alt],[aria-label],[placeholder]')] : []).forEach(e=>{
+    if (!e.getAttribute || e.closest('.lang')) return;
+    ATTR.forEach(a=>{ if(!e.hasAttribute(a)) return; const key='o'+a.replace('-',''); if(!e.dataset[key]) e.dataset[key]=e.getAttribute(a); e.setAttribute(a, T(e.dataset[key])); });
+  });
+};
+const setLang = l => {
+  lang = ['te','hi'].includes(l) ? l : 'en'; document.documentElement.lang = lang;
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.l===lang));
+  tr(document.body); if (typeof upd==='function') upd();
+  try { localStorage.setItem('somango-lang', lang); } catch(e) {}
+};
+new MutationObserver(ms=>{ if(lang!=='en') ms.forEach(m=>m.addedNodes.forEach(x=>tr(x))); }).observe(document.body,{childList:true,subtree:true});
+document.querySelector('.lang').addEventListener('click', e=>{ const b=e.target.closest('button'); if(b) setLang(b.dataset.l); });
+
+const cimg = c => `img/crop-${c[0].toLowerCase().replace(' ','-').replace('gourds','gourd')}.jpg`;
+$('list').innerHTML = ITEMS.map(x=>`<article class="item"><div class="pic">${x.s}</div><h3>${x.n}</h3><p>${x.p}</p><small>For: ${x.f}</small><a class="btn" href="#enquire" data-want="${x.n}">Ask for price</a></article>`).join('');
+$('bugs').innerHTML = PESTS.map(p=>`<a href="#enquire" data-want="${p[3]}"><img src="img/pest-${p[0]}.jpg" width="700" height="700" loading="lazy" alt="${p[1]}"><div><h3>${p[1]}</h3><p>${p[2]}</p><b>Ask for the lure</b></div></a>`).join('');
+$('fItem').innerHTML = [...ITEMS.map(x=>x.n),"Dealership or bulk order","Not sure, please advise"].map(x=>`<option value="${x}">${x}</option>`).join('');
+$('pick').innerHTML = CROPS.map((c,i)=>`<button type="button" id="crop${i}" data-i="${i}" aria-pressed="false"><img src="${cimg(c)}" width="700" height="700" loading="lazy" alt=""><span>${c[0]}</span></button>`).join('');
+const show = i => {const c=CROPS[i];
+  document.querySelectorAll('#pick button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+  $('ans').innerHTML=`<img src="${cimg(c)}" width="700" height="700" alt="${c[0]} crop"><h3>${c[0]}</h3><dl><div><dt>Main pest to trap</dt><dd>${c[1]}</dd></div><div><dt>What to use</dt><dd>${c[2]}</dd></div><div><dt>When to put it up</dt><dd>${c[3]}</dd></div></dl><a class="btn" href="#enquire" data-want="${ITEMS[c[4]].n}">Ask for price</a>`;};
+const text = () => {const v=i=>$(i).value.trim();
+  return [T(/^(Deal|Not)/.test(v('fItem'))?"Hello Somango, my enquiry:":"Hello Somango, I would like the price for:")+" "+T(v('fItem')),v('fQty')&&T("Acres or quantity:")+" "+v('fQty'),v('fName')&&T("Name:")+" "+v('fName'),v('fPlace')&&T("Place:")+" "+v('fPlace')].filter(Boolean).join('\n');};
+const upd = () => {const t=text();$('msg').textContent=t;$('wa').href=`https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(t)}`;};
+$('cPhone').textContent = CONTACT.whatsapp ? '+91 91219 94888' : 'Number to be added';
+$('cMail').textContent = CONTACT.email; $('cAddr').textContent = CONTACT.address;
+if(!CONTACT.email) $('cMail').parentElement.remove(); if(!CONTACT.address) $('cAddr').parentElement.remove();
+$('pick').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-want]');if(a){$('fItem').value=a.dataset.want;upd()}});
+$('form').addEventListener('input',upd);$('form').addEventListener('submit',e=>e.preventDefault());
+$('copy').addEventListener('click',async()=>{let ok=true;try{await navigator.clipboard.writeText(text())}catch{ok=false;getSelection().selectAllChildren($('msg'))}
+  $('copy').textContent=T(ok?'Copied':'Selected, now copy');setTimeout(()=>$('copy').textContent=T('Copy message'),2000)});
+show(0);upd();
+let saved='en'; try { saved = localStorage.getItem('somango-lang') || 'en'; } catch(e) {}
+setLang(saved);
+}
+</script>
+</body>
+</html>
